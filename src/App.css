@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 0;
+  background: #fff;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid #b54a90;
+  outline-offset: 4px;
+}
+
+.container {
+  width: min(100% - 32px, 1280px);
+  margin-inline: auto;
+}
+
+/* Navbar */
+
+.navbar {
+  background: #000;
+  color: #fff;
+}
+
+.navbar-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  min-height: 60px;
+  padding-block: 10px;
+}
+
+.navbar-logo,
+.footer-logo {
+  display: inline-block;
+  width: 150px;
+}
+
+.navbar-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 30px;
+  list-style: none;
+}
+
+.navbar-menu a {
+  font-size: 12px;
+  text-decoration: none;
+  text-transform: uppercase;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s linear;
+  padding: 5px;
+}
+
+.navbar-menu a:hover {
+  border-bottom: 2px solid #fff;
+}
+
+.navbar-icons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+}
+
+.navbar-icons img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+.navbar-icons img:hover{
+  transform: scale(1.5);
+}
+/* Hero */
+
+.hero {
+  padding-top: clamp(24px, 3vw, 52px);
+  background: #f0f0f0;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: clamp(26px, 3vw, 46px);
+  line-height: 1.15;
+}
+
+.hero-content p {
+  max-width: 430px;
+  margin: 22px auto 16px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.hero-button {
+  display: inline-block;
+  min-width: 155px;
+  padding: 12px 24px;
+  border-radius: 4px;
+  background: #812860;
+  color: #fff;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 22%);
+  font-size: 14px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s linear;
+  border:  3px solid transparent;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.hero-button:hover {
+  border: 3px solid #69214e;
+  background-color: transparent;
+  color: #69214e;
+}
+
+.hero-banner {
+  position: relative;
+  margin-top: clamp(24px, 3vw, 50px);
+}
+
+.hero-image {
+  width: 100%;
+  aspect-ratio: 3.44 / 1;
+  object-fit: cover;
+  border-radius: 3px 3px 0 0;
+}
+
+.hero-badge {
+  position: absolute;
+  top: 5%;
+  left: 22%;
+  width: 12%;
+  min-width: 54px;
+  height: auto;
+}
+
+/* Ideas va Store */
+
+.main-content {
+  padding-block: clamp(28px, 3vw, 54px);
+}
+
+.main-content > section + section {
+  margin-top: clamp(28px, 3vw, 54px);
+}
+
+.section-heading {
+  margin-bottom: clamp(20px, 2.5vw, 44px);
+  font-size: clamp(23px, 2.8vw, 44px);
+  line-height: 1.15;
+}
+
+.ideas-grid,
+.store-grid {
+  display: grid;
+  gap: clamp(18px, 2vw, 36px);
+}
+
+.ideas-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.store-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.idea-image,
+.store-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.idea-image {
+  aspect-ratio: 3 / 2;
+}
+
+.store-image {
+  aspect-ratio: 9 / 10;
+}
+
+.card-title {
+  margin: 14px 0 8px;
+  font-size: clamp(16px, 1.55vw, 24px);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.card-link {
+  display: inline-block;
+  padding-block: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  text-underline-offset: 2px;
+}
+
+.card-link:hover {
+  color: #812860;
+}
+
+.store-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.store-description {
+  margin: 4px 0 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.store-card .card-link {
+  margin-top: auto;
+}
+
+/* Sale */
+
+.sale {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.04fr);
+}
+
+.sale-image {
+  width: 100%;
+  aspect-ratio: 1.16 / 1;
+  object-fit: cover;
+}
+
+.sale-content {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 12px;
+  padding: 24px 12px;
+  background: #c2c2c2;
+  text-align: center;
+}
+
+.sale-content h2 {
+  font-size: clamp(18px, 2.35vw, 40px);
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.sale-content p {
+  color: #8a2869;
+  font-size: clamp(18px, 2.3vw, 38px);
+  font-weight: 700;
+}
+
+/* Footer */
+
+.footer {
+  padding: clamp(32px, 4vw, 68px) 0 22px;
+  background: #000;
+  color: #fff;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.footer-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #666;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 10px 16px;
+  font-size: 12px;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px 0 30px;
+}
+
+.footer-socials img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.footer-socials a:hover {
+  opacity: 0.75;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  color: #ddd;
+  font-size: 11px;
+}
+
+/* Planshet va telefon */
+
+@media (max-width: 760px) {
+  .navbar-inner {
+    grid-template-columns: 1fr auto;
+  }
+
+  .navbar-menu {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .hero-image {
+    aspect-ratio: 2.5 / 1;
+  }
+
+  .store-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .ideas-grid,
+  .store-grid,
+  .sale {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar-menu {
+    gap: 10px 18px;
+  }
+
+  .navbar-menu a {
+    font-size: 11px;
+  }
+
+  .hero-image {
+    aspect-ratio: 2 / 1;
+  }
+
+  .sale-content {
+    padding-block: 28px;
+  }
+
+  .footer-nav {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 18px;
+  }
+
+  .footer-logo {
+    grid-row: 1;
+  }
+}
